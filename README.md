@@ -51,7 +51,7 @@ These are empty on purpose. On the public page the empty blocks stay in the HTML
 
 | Topic | Where to fill it |
 | --- | --- |
-| Personal motto | Hero, `data-todo="motto"`. His own sentence only. |
+| Personal motto | Live line, written when he asked: “Sayıyı gör. Oyunu oku.” Replace `motto.body` if he wants different words. |
 | U21 statistician | Team name, country if any, and years. `data-todo="u21"`. |
 | Month-level dates | Year ranges are printed as given. The only confirmed month is August 2025 (THY). Some ranges overlap: national team 2016–2023, Tokat Belediye Plevne 2019–2022, Al Ain 2022–2024. |
 | Education | Profile, `data-todo="education"`. |

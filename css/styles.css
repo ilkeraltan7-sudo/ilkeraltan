@@ -525,12 +525,13 @@ h1 {
 }
 
 .motto {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 0.9rem;
-  color: var(--muted);
+  margin-top: 0.95rem;
+  max-width: 40rem;
+  font-family: var(--display);
+  font-weight: 750;
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
 }
 
 .cta-row {
