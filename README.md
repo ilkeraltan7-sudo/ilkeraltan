@@ -29,7 +29,7 @@ The site is the repository root. There is no install and no build command.
 1. Push the files to a public GitHub repository (a project site or a user site).
 2. In the repository settings, open Pages and deploy from branch `main`, folder `/ (root)`.
 3. `.nojekyll` is already in the root so asset folders are published as-is.
-4. When the public URL exists, fill in the production-url note in `index.html` (see placeholders). Social networks need absolute `og:image` and `twitter:image` URLs.
+4. The live address is https://ilkeraltan7-sudo.github.io/ilkeraltan/ . Canonical and social image tags in `index.html` already point there.
 
 ### Vercel
 
@@ -61,7 +61,7 @@ These are empty on purpose. Do not invent the missing facts.
 | People | `data-todo="people-coaches"` and `data-todo="people-players"`. Davide Mazzanti is already named as THY head coach in the profile. |
 | Interviews and press | `data-todo="press"`. Title, outlet, date and URL. |
 | PDF CV | `data-todo="cv-pdf"`. Save the file as `cv/ilker-altan.pdf` and replace the disabled button. |
-| Public site URL | `TODO(production-url)` in `index.html`: canonical, `og:url`, and absolute social images. |
+| Public site URL | Set to https://ilkeraltan7-sudo.github.io/ilkeraltan/ |
 | Email or phone | `TODO(contact)` in the footer, only if he wants them public. |
 
 Leagues, divisions and head coaches of past teams are omitted because they were not provided.

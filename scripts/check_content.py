@@ -23,6 +23,8 @@ ALLOWED_URLS = {
     "https://linkedin.com/in/ilker-altan-51354b149",
     "https://volleyzones.com",
     "https://schema.org",
+    "https://ilkeraltan7-sudo.github.io/ilkeraltan/",
+    "https://ilkeraltan7-sudo.github.io/ilkeraltan/img/og.webp",
 }
 
 EXTRA_KEYS = {"meta.title", "meta.desc", "meta.imageAlt", "nav.close", "lang.changed"}
