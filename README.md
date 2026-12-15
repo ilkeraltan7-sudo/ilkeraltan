@@ -47,7 +47,7 @@ Search the project for `TODO(` and `data-todo` when filling a gap.
 
 ## Placeholders
 
-These are empty on purpose. Do not invent the missing facts.
+These are empty on purpose. On the public page the empty blocks stay in the HTML with the `hidden` attribute, so the live site reads as a finished page. Remove `hidden` when the facts are filled. Do not invent the missing facts.
 
 | Topic | Where to fill it |
 | --- | --- |

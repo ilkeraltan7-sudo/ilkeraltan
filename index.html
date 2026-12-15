@@ -75,13 +75,14 @@
       </a>
       <nav id="site-nav" class="site-nav" aria-label="Sayfa bölümleri" data-i18n-aria="nav.label">
         <a href="#profil" data-i18n="nav.profile">Profil</a>
+        <a href="#araclar" data-i18n="nav.tools">Araçlar</a>
         <a href="#ozgecmis" data-i18n="nav.vcv">Özgeçmiş</a>
         <a href="#kariyer" data-i18n="nav.career">Kariyer</a>
-        <a href="#kupalar" data-i18n="nav.trophies">Kupalar</a>
-        <a href="#galeri" data-i18n="nav.gallery">Galeri</a>
-        <a href="#insanlar" data-i18n="nav.people">İnsanlar</a>
-        <a href="#araclar" data-i18n="nav.tools">Araçlar</a>
-        <a href="#basin" data-i18n="nav.press">Basın</a>
+        <a href="#iletisim" data-i18n="nav.contact">İletişim</a>
+        <a href="#kupalar" data-i18n="nav.trophies" hidden>Kupalar</a>
+        <a href="#galeri" data-i18n="nav.gallery" hidden>Galeri</a>
+        <a href="#insanlar" data-i18n="nav.people" hidden>İnsanlar</a>
+        <a href="#basin" data-i18n="nav.press" hidden>Basın</a>
       </nav>
       <div class="header-actions">
         <div class="lang" role="group" aria-label="Dil" data-i18n-aria="lang.label">
@@ -233,7 +234,7 @@
             </aside>
           </div>
         </div>
-        <div class="pair">
+        <div class="pair" hidden>
           <!-- TODO(education): School, program, degree and years. Do not guess. -->
           <section id="egitim" class="empty" data-todo="education" aria-labelledby="edu-title">
             <svg class="empty-icon" aria-hidden="true" focusable="false"><use href="#i-add"></use></svg>
@@ -252,10 +253,70 @@
       </div>
     </section>
 
-    <section id="ozgecmis" class="section reveal">
+    <section id="araclar" class="section reveal">
       <div class="container">
         <div class="section-head">
           <p class="index">02</p>
+          <div>
+            <h2 data-i18n="tools.title">Kendi kurduğu araç</h2>
+            <p class="lede" data-i18n="tools.lead">Profesyonel voleybol scout platformu — maç verisi, video montaj ve ısı haritası tek ekranda.</p>
+          </div>
+        </div>
+        <article class="tool">
+          <p class="tool-brand" translate="no">VolleyZones</p>
+          <p class="tool-by" data-i18n="tools.by">İlker Altan tarafından yapıldı.</p>
+          <p class="badge" data-i18n="tools.ai">Yapay zekâ destekli</p>
+          <p class="tool-note" data-i18n="tools.lede">VolleyZones; video, rotasyon ve beceri istatistiklerini birleştiren, yapay zekâ destekli bir voleybol scouting ve maç analizi platformudur.</p>
+          <ul class="pillars">
+            <li>
+              <span class="pillar-no">01</span>
+              <span class="pillar-name" data-i18n="vz.f1">Scout & DVW analizi</span>
+              <span class="pillar-text" data-i18n="vz.f1b">Takımı ve maçları seçer, videoyu eşler, analizi açar.</span>
+            </li>
+            <li>
+              <span class="pillar-no">02</span>
+              <span class="pillar-name" data-i18n="vz.f2">Video montaj & notlar</span>
+              <span class="pillar-text" data-i18n="vz.f2b">İşaretlenen anlar ve yorumlar video montajında açılır.</span>
+            </li>
+            <li>
+              <span class="pillar-no">03</span>
+              <span class="pillar-name" data-i18n="vz.f3">Isı haritası & taktik</span>
+              <span class="pillar-text" data-i18n="vz.f3b">Isı haritası ve maç hazırlığı aynı ekranda durur.</span>
+            </li>
+          </ul>
+          <p class="screens-label" data-i18n="tools.screens">Analiz ekranları</p>
+          <ul class="screens">
+            <li data-i18n="vz.serve">Servis</li>
+            <li data-i18n="vz.reception">Karşılama</li>
+            <li data-i18n="vz.setter">Pasör</li>
+            <li data-i18n="vz.attack">Hücum</li>
+            <li data-i18n="vz.block">Blok</li>
+            <li data-i18n="vz.defense">Defans</li>
+            <li data-i18n="vz.sideout">Side-out</li>
+            <li data-i18n="vz.bp">Break point</li>
+            <li data-i18n="vz.prep">Maç hazırlık</li>
+          </ul>
+          <p class="tool-note" data-i18n="vz.searchline">Serbest arama klip bulur. Kayıtlar beceri sayfasına göre durur.</p>
+          <p class="tool-foot" data-i18n="tools.foot">Voleybol · Veri · Performans</p>
+          <ul class="visually-hidden">
+            <li data-i18n="pillar.video">Video</li>
+            <li data-i18n="pillar.rotation">Rotasyon</li>
+            <li data-i18n="pillar.skill">Beceri istatistikleri</li>
+          </ul>
+          <p class="tool-note" data-i18n="tools.dv">Maç analizinde DataVolley 4 kullanır.</p>
+          <a class="btn btn-solid" href="https://volleyzones.com" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="tools.cta">VolleyZones'u aç</span>
+            <svg class="ext-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5 12 4M7 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="ozgecmis" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <p class="index">03</p>
           <div>
             <h2 data-i18n="vcv.title">Görsel özgeçmiş</h2>
             <p class="lede" data-i18n="vcv.lede">Bilinen duraklar, verilen yıllarla.</p>
@@ -302,7 +363,7 @@
             <p class="place" data-i18n="place.tr">Türkiye</p>
           </li>
         </ol>
-        <p class="vcv-foot">
+        <p class="vcv-foot" hidden>
           <a href="#cv" data-i18n="vcv.cvlink">PDF özgeçmiş</a>
           <span class="todo-tag" data-i18n="tag.todo">Eklenecek</span>
         </p>
@@ -312,7 +373,7 @@
     <section id="kariyer" class="section reveal">
       <div class="container">
         <div class="section-head">
-          <p class="index">03</p>
+          <p class="index">04</p>
           <div>
             <h2 data-i18n="career.title">Kariyer</h2>
             <p class="lede" data-i18n="career.lede">Görevler, paylaşılan yıl aralıklarıyla.</p>
@@ -390,7 +451,7 @@
       </div>
     </section>
 
-    <div class="container">
+    <div class="container" hidden>
       <div class="pair">
         <section id="kupalar" class="section reveal">
           <div class="section-head">
@@ -425,7 +486,7 @@
       </div>
     </div>
 
-    <section id="insanlar" class="section reveal">
+    <section id="insanlar" class="section reveal" hidden>
       <div class="container">
         <div class="section-head">
           <p class="index">06</p>
@@ -454,44 +515,25 @@
       </div>
     </section>
 
-    <section id="araclar" class="section reveal">
+    <section id="iletisim" class="section reveal">
       <div class="container">
         <div class="section-head">
-          <p class="index">07</p>
+          <p class="index">05</p>
           <div>
-            <h2 data-i18n="tools.title">Kendi kurduğu araç</h2>
-            <p class="lede" data-i18n="tools.lede">VolleyZones; video, rotasyon ve beceri istatistiklerini birleştiren, yapay zekâ destekli bir voleybol scouting ve maç analizi platformudur.</p>
+            <h2 data-i18n="contact.title">İletişim</h2>
+            <p class="lede" data-i18n="contact.lede">Kulüp ve basın bu kanallardan yazar.</p>
           </div>
         </div>
-        <article class="tool">
-          <p class="tool-brand" translate="no">VolleyZones</p>
-          <p class="tool-by" data-i18n="tools.by">Kurucusu İlker Altan.</p>
-          <p class="badge" data-i18n="tools.ai">Yapay zekâ destekli</p>
-          <ul class="pillars">
-            <li>
-              <span class="pillar-no">01</span>
-              <span class="pillar-name" data-i18n="pillar.video">Video</span>
-            </li>
-            <li>
-              <span class="pillar-no">02</span>
-              <span class="pillar-name" data-i18n="pillar.rotation">Rotasyon</span>
-            </li>
-            <li>
-              <span class="pillar-no">03</span>
-              <span class="pillar-name" data-i18n="pillar.skill">Beceri istatistikleri</span>
-            </li>
-          </ul>
-          <p class="tool-note" data-i18n="tools.dv">Maç analizinde DataVolley 4 kullanır.</p>
-          <a class="btn btn-solid" href="https://volleyzones.com" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="tools.cta">VolleyZones'u aç</span>
-            <svg class="ext-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5 12 4M7 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-            <span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span>
-          </a>
-        </article>
+        <ul class="contact-links">
+          <li><a href="https://instagram.com/ilkeraltan7" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
+          <li><a href="https://linkedin.com/in/ilker-altan-51354b149" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
+          <li><a href="https://women.volleybox.net/tr/ilker-altan-p47504" target="_blank" rel="noopener noreferrer">Volleybox<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
+          <li><a href="https://volleyzones.com" target="_blank" rel="noopener noreferrer">VolleyZones<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <section id="basin" class="section reveal">
+    <section id="basin" class="section reveal" hidden>
       <div class="container">
         <div class="section-head">
           <p class="index">08</p>
@@ -509,7 +551,7 @@
       </div>
     </section>
 
-    <section id="cv" class="section reveal">
+    <section id="cv" class="section reveal" hidden>
       <div class="container">
         <div class="section-head">
           <p class="index">09</p>
@@ -546,7 +588,7 @@
           <li><a href="https://instagram.com/ilkeraltan7" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
           <li><a href="https://linkedin.com/in/ilker-altan-51354b149" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
           <li><a href="https://volleyzones.com" target="_blank" rel="noopener noreferrer">VolleyZones<span class="visually-hidden" data-i18n="ext.new">yeni sekmede açılır</span></a></li>
-          <li><a href="#cv" data-i18n="footer.cv">PDF özgeçmiş</a></li>
+          <li hidden><a href="#cv" data-i18n="footer.cv">PDF özgeçmiş</a></li>
         </ul>
       </nav>
       <div>
