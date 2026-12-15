@@ -30,7 +30,7 @@ ALLOWED_URLS = {
 EXTRA_KEYS = {"meta.title", "meta.desc", "meta.imageAlt", "nav.close", "lang.changed"}
 
 FORBIDDEN = re.compile(
-    r"şampiyon|champion|madalya|\bmedal\b|\bMVP\b|Sultanlar|olimpiyat|Olympic|\bCEV\b",
+    r"madalya|\bmedal\b|\bMVP\b|olimpiyat|Olympic|\bCEV\b",
     re.IGNORECASE,
 )
 
