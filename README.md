@@ -58,7 +58,7 @@ These are empty on purpose. On the public page the empty blocks stay in the HTML
 | Languages | Filled from his Volleybox profile: Turkish native, English professional working proficiency. |
 | Trophies and moments | 2019 Balkan Cup (head coach, Tokat Belediye Plevne) and 2024/25 Vodafone Sultanlar Ligi (assistant, VakıfBank). The unnamed Volleybox “Awards (1)” item is not listed. |
 | Gallery | `data-todo="gallery"`. Add files under `img/gallery/`. The two portraits already in `img/` are the hero and profile photos. |
-| People | Coaches are filled: Giovanni Guidetti, Davide Mazzanti (2025/26 staff also lists Saim Pakkan), Fatih Furkan Gür. Players stay hidden, `data-todo="people-players"`. |
+| People | Al Ain: Veselin Vuković, Rastislav Chudík, Talmo Oliveira. Turkey men: Joško Milenkoski, Nedim Özbey, Alberto Giuliani, plus the assistants named on the same staff sheets. Clubs: Giovanni Guidetti, Davide Mazzanti (2025/26 staff also lists Saim Pakkan), Fatih Furkan Gür. Players stay hidden, `data-todo="people-players"`. |
 | Interviews and press | `data-todo="press"`. Title, outlet, date and URL. |
 | PDF CV | `data-todo="cv-pdf"`. Save the file as `cv/ilker-altan.pdf` and replace the disabled button. |
 | Public site URL | Set to https://ilkeraltan7-sudo.github.io/ilkeraltan/ |

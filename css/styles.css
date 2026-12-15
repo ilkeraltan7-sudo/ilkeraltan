@@ -989,6 +989,14 @@ section[id] {
   max-width: 46rem;
 }
 
+.people-group + .people-group {
+  margin-top: 1.5rem;
+}
+
+.people-group .kicker {
+  margin-bottom: 0.65rem;
+}
+
 .people-grid {
   display: grid;
   gap: 0.75rem;
